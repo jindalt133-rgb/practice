@@ -1,0 +1,15 @@
+from concurrent.futures import ProcessPoolExecutor
+import time
+def cpu_count(n):
+    total=0
+    for i in range(n):
+        total+=i+1
+    return total
+if __name__=="__main__":
+    start=time.time()
+    with ProcessPoolExecutor() as executor:
+        result=executor.map(cpu_count,[100_000_000, 200_000_000, 300_000_000, 400_000_000])
+
+    end=time.time()
+    print("results", list(result))
+    print("Time taken", end-start)
