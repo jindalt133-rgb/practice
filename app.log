@@ -1,0 +1,8 @@
+root - DEBUG - Debug message
+2025-12-10 16:39:18,108 - DEBUG - Debug message
+2025-12-10 16:39:18,108 - INFO - Starting the application
+2025-12-10 16:39:18,108 - WARNING - Low disk space warning
+2025-12-10 16:39:18,108 - ERROR - File not found error
+2025-12-10 16:39:18,108 - CRITICAL - Critical failure in system
+2025-12-10 21:02:02,625 - myApp - INFO - Application started
+This will go inside app.log
